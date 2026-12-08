@@ -1,0 +1,13 @@
+{
+  "name": "corsia-centrale",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offerte non alimentari Lidl (Parkside, Silvercrest, Livarno…) in un catalogo locale",
+  "type": "module",
+  "scripts": {
+    "start": "node --use-system-ca server.mjs",
+    "update": "node --use-system-ca scripts/update.mjs",
+    "build": "node scripts/build-static.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

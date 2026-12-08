@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corsia Centrale · offerte non alimentari</title>
+  <meta name="theme-color" content="#23343F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Corsia Centrale">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="wordmark" href="#" data-view="now" aria-label="Corsia Centrale, torna alle offerte">
+        <span class="wordmark__main">Corsia<br>Centrale</span>
+        <span class="wordmark__sub">il non alimentare della settimana</span>
+      </a>
+      <label class="search">
+        <span class="sr-only">Cerca prodotti</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="q" type="search" placeholder="Cerca: trapano, friggitrice, Parkside…" autocomplete="off">
+      </label>
+      <div class="topbar__actions">
+        <button class="btn btn--ghost" id="btn-update" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg>
+          <span>Aggiorna dati</span>
+        </button>
+        <button class="btn btn--fav" type="button" data-view="fav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+          <span>Preferiti</span> <b id="fav-count">0</b>
+        </button>
+      </div>
+    </div>
+    <p class="updated" id="updated"></p>
+  </header>
+
+  <section class="week" aria-label="Arrivi nei negozi per giorno">
+    <div class="week__inner" id="week"></div>
+  </section>
+
+  <nav class="tabs" aria-label="Sezioni">
+    <div class="tabs__inner">
+      <button class="tab" data-view="now">Disponibili ora <span class="tab__n" id="n-now"></span></button>
+      <button class="tab" data-view="soon">In arrivo <span class="tab__n" id="n-soon"></span></button>
+      <button class="tab" data-view="all">Tutto <span class="tab__n" id="n-all"></span></button>
+      <button class="tab" data-view="fav">Preferiti</button>
+      <button class="tab tab--action" data-view="action">Action</button>
+    </div>
+  </nav>
+
+  <main class="layout" id="main">
+    <aside class="filters" id="filters" aria-label="Filtri">
+      <div class="filters__head">
+        <h2>Filtri</h2>
+        <button class="link" id="reset" type="button">Azzera</button>
+      </div>
+      <fieldset>
+        <legend>Negozio</legend>
+        <div id="f-store" class="checklist"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Reparto</legend>
+        <div id="f-cat" class="checklist"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Marca</legend>
+        <div id="f-brand" class="checklist checklist--scroll"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Prezzo (€)</legend>
+        <div class="range">
+          <input id="f-min" type="number" min="0" step="1" placeholder="da" inputmode="decimal">
+          <span>–</span>
+          <input id="f-max" type="number" min="0" step="1" placeholder="a" inputmode="decimal">
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Altro</legend>
+        <label class="check"><input type="checkbox" id="f-disc"> Solo con sconto</label>
+        <label class="check"><input type="checkbox" id="f-ended"> Mostra offerte terminate</label>
+      </fieldset>
+    </aside>
+
+    <section class="results">
+      <div class="results__bar">
+        <p id="count" class="results__count" aria-live="polite"></p>
+        <div class="results__tools">
+          <button class="btn btn--small btn--filters" id="toggle-filters" type="button" aria-controls="filters">Filtri</button>
+          <label class="sort">Ordina
+            <select id="sort">
+              <option value="date">Data di arrivo</option>
+              <option value="price-asc">Prezzo crescente</option>
+              <option value="price-desc">Prezzo decrescente</option>
+              <option value="disc">Sconto più alto</option>
+              <option value="name">Nome A–Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="active-day" class="active-day" hidden></div>
+      <div id="grid" class="grid"></div>
+      <div id="more" class="more" hidden></div>
+      <div id="empty" class="empty" hidden></div>
+    </section>
+  </main>
+
+  <dialog id="detail" class="detail" aria-labelledby="d-title">
+    <div id="detail-body"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
