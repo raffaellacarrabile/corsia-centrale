@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-15T02:26:17.272Z",
+ "updatedAt": "2026-12-16T17:28:08.142Z",
  "counts": {
   "lidl": 118,
-  "eurospin": 772,
+  "eurospin": 773,
   "md": 760
  },
  "errors": {
-  "eurospin": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
   "md": "MD Webstore ha risposto 403 per 1412-fai-da-te-auto-e-moto pag 1"
  }
 }
