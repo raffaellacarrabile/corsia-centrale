@@ -37,7 +37,7 @@
   "id": "lidl:11083438",
   "store": "lidl",
   "title": "Mini aspirapolvere-liquidi ricaricabile",
-  "fullTitle": "Silvercrest Mini aspirapolvere-liquidi ricaricabile",
+  "fullTitle": "SILVERCREST Mini aspirapolvere-liquidi ricaricabile",
   "brand": "Silvercrest",
   "category": "Cucina e Casalinghi",
   "subcategory": "Pulizia della casa",
@@ -407,7 +407,7 @@
   "id": "lidl:11112251",
   "store": "lidl",
   "title": "Ferro da stiro con caldaia",
-  "fullTitle": "Silvercrest Ferro da stiro con caldaia",
+  "fullTitle": "SILVERCREST Ferro da stiro con caldaia",
   "brand": "Silvercrest",
   "category": "Cucina e Casalinghi",
   "subcategory": "Lavaggio e stiratura",
@@ -652,8 +652,8 @@
   "note": null,
   "ian": "521427",
   "url": "https://www.lidl.it/p/silvercrest-raclette-grill/p11112710",
-  "availabilityText": "dal 17.12. solo in punto vendita",
-  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
+  "availabilityText": "Solo in punto vendita dal 17.12.",
+  "availabilityType": "IN_STORE_FROM_DATE_PAST",
   "onlineAvailable": false,
   "validFrom": 1797462000000,
   "validUntil": null,
@@ -1179,8 +1179,8 @@
   "note": null,
   "ian": "518627",
   "url": "https://www.lidl.it/p/parkside-performance-set-banco-da-lavoro-multifunzione/p11084758",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1214,8 +1214,8 @@
   "note": null,
   "ian": "479069",
   "url": "https://www.lidl.it/p/parkside-performance-giacca-da-lavoro-per-uomo/p11096837",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1249,8 +1249,8 @@
   "note": null,
   "ian": "479070",
   "url": "https://www.lidl.it/p/parkside-performance-pantaloni-da-lavoro-per-uomo-con-dettagli-riflettenti/p11096838",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1280,8 +1280,8 @@
   "note": null,
   "ian": "527930",
   "url": "https://www.lidl.it/p/parkside-valigetta-portattrezzi-35-pezzi/p11101975",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1319,8 +1319,8 @@
   "note": null,
   "ian": "521483",
   "url": "https://www.lidl.it/p/parkside-scala-multifunzione-4-in-1/p11102030",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1357,8 +1357,8 @@
   "note": null,
   "ian": "497016",
   "url": "https://www.lidl.it/p/parkside-avvitatore-a-percussione-ricaricabile/p11103149",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1393,8 +1393,8 @@
   "note": null,
   "ian": "521471",
   "url": "https://www.lidl.it/p/parkside-avvitatore-ricaricabile/p11111763",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1429,8 +1429,8 @@
   "note": "Nuovo",
   "ian": "525104",
   "url": "https://www.lidl.it/p/parkside-zaino-portautensili/p11112383",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1466,8 +1466,8 @@
   "note": null,
   "ian": "523155",
   "url": "https://www.lidl.it/p/parkside-set-pinza-crimpatrice/p11112429",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1501,8 +1501,8 @@
   "note": null,
   "ian": "511006",
   "url": "https://www.lidl.it/p/parkside-set-trapano-a-percussione/p11119275",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1537,8 +1537,8 @@
   "note": null,
   "ian": "515829",
   "url": "https://www.lidl.it/p/parkside-box-portaminuteria-l/p11119947",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1573,8 +1573,8 @@
   "note": null,
   "ian": "518234",
   "url": "https://www.lidl.it/p/parkside-box-portaminuteria-m/p11120289",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1610,8 +1610,8 @@
   "note": null,
   "ian": "524753",
   "url": "https://www.lidl.it/p/parkside-performance-set-trapano-avvitatore-ricaricabile/p11121218",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1643,8 +1643,8 @@
   "note": null,
   "ian": "524983",
   "url": "https://www.lidl.it/p/parkside-borsa-con-attrezzi-da-lavoro-23-pezzi/p11121251",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1678,8 +1678,8 @@
   "note": null,
   "ian": "540307",
   "url": "https://www.lidl.it/p/parkside-performance-set-punte-6-o-7-pezzi/p11123974",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1712,8 +1712,8 @@
   "note": null,
   "ian": "493431",
   "url": "https://www.lidl.it/p/crivit-leggings-sportivi-da-donna/p11081909",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1747,8 +1747,8 @@
   "note": null,
   "ian": "493430",
   "url": "https://www.lidl.it/p/crivit-reggiseno-sportivo-medium-level/p11108546",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1782,8 +1782,8 @@
   "note": null,
   "ian": "513778",
   "url": "https://www.lidl.it/p/crivit-giacca-sportiva-da-donna/p11109479",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1821,8 +1821,8 @@
   "note": null,
   "ian": "493436",
   "url": "https://www.lidl.it/p/crivit-accessori-per-yoga-pilates/p11116431",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1857,8 +1857,8 @@
   "note": null,
   "ian": "514805",
   "url": "https://www.lidl.it/p/crivit-maglia-sportiva-da-uomo/p11119814",
-  "availabilityText": "solo in punto vendita dal 21.12.",
-  "availabilityType": "IN_STORE_FROM_DATE_FUTURE",
+  "availabilityText": "dal 21.12. solo in punto vendita",
+  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
   "onlineAvailable": false,
   "validFrom": 1797807600000,
   "validUntil": null,
@@ -1930,8 +1930,8 @@
   "note": null,
   "ian": "496863",
   "url": "https://www.lidl.it/p/livarno-tappeto-catturasporco-40x60cm/p11110771",
-  "availabilityText": "dal 17.12. solo in punto vendita",
-  "availabilityType": "IN_STORE_FROM_DATE_TODAY",
+  "availabilityText": "Solo in punto vendita dal 17.12.",
+  "availabilityType": "IN_STORE_FROM_DATE_PAST",
   "onlineAvailable": false,
   "validFrom": 1797462000000,
   "validUntil": null,
@@ -2375,7 +2375,7 @@
   "id": "lidl:11128628",
   "store": "lidl",
   "title": "Tavoletta luminosa a LED",
-  "fullTitle": "Crelando Tavoletta luminosa a LED",
+  "fullTitle": "CRELANDO Tavoletta luminosa a LED",
   "brand": "Crelando",
   "category": "Bambini e Giocattoli",
   "subcategory": "Scuola e creatività",
@@ -28529,43 +28529,6 @@
   "maxPrice": 4.19
  },
  {
-  "id": "md:4373",
-  "store": "md",
-  "title": "Set cacciaviti isolanti",
-  "fullTitle": "ALKPOWER - SET CACCIAVITI ISOLANTI",
-  "brand": "Alkpower",
-  "category": "Fai da te e Giardino",
-  "subcategory": "Utensili e attrezzi",
-  "department": "Fai da te e Giardino",
-  "price": 9.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/7/7/4/6/7746-large_default.jpg"
-  ],
-  "features": [
-   "Set cacciaviti isolanti,",
-   "6 pezzi,",
-   "Punte a croce e a taglio,",
-   "Robusti grazie alla lama passante in acciaio inox,",
-   "Maneggevolezza grazie alla forma ergonomica,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "186310",
-  "url": "https://webstore.mdspa.it/utensili-e-attrezzi/4373-cacciaviti-isolanti-8052239063105.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 9.99,
-  "maxPrice": 9.99
- },
- {
   "id": "md:4371",
   "store": "md",
   "title": "Pinza universale 190 mm",
@@ -28639,42 +28602,6 @@
   "maxPrice": 0.99
  },
  {
-  "id": "md:3737",
-  "store": "md",
-  "title": "Coprivolante racing",
-  "fullTitle": "COPRIVOLANTE RACING",
-  "brand": "Alkpower",
-  "category": "Fai da te e Giardino",
-  "subcategory": "Accessori auto e moto",
-  "department": "Fai da te e Giardino",
-  "price": 3.99,
-  "oldPrice": 4.989995,
-  "discountPct": 100,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/6/3/9/0/6390-large_default.jpg"
-  ],
-  "features": [
-   "Coprivolante universale,",
-   "Diametro 38 cm,",
-   "Antiscivolo,",
-   "Antisudore,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "186154",
-  "url": "https://webstore.mdspa.it/accessori-auto-e-moto/3737-copri-volante-universale-8052239061545.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 3.99,
-  "maxPrice": 3.99
- },
- {
   "id": "md:3336",
   "store": "md",
   "title": "Scaletto 4 gradini in legno",
@@ -28744,6 +28671,369 @@
   "timesSeen": 1,
   "minPrice": 8.33,
   "maxPrice": 8.33
+ },
+ {
+  "id": "md:7736",
+  "store": "md",
+  "title": "Mxd by-225a - piastra per capelli ricaricabile",
+  "fullTitle": "MXD BY-225A - PIASTRA PER CAPELLI RICARICABILE",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Asciugacapelli e piastre",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 14.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16383-large_default/piastra-ricaricabile-a-batteri.jpg"
+  ],
+  "features": [
+   "Piastra per Capelli Ricaricabile MXD con Piastre in Ceramica"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102691",
+  "url": "https://webstore.mdspa.it/asciugacapelli-e-piastre/7736-piastra-ricaricabile-a-batteri-8052239026919.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 14.9,
+  "maxPrice": 14.9
+ },
+ {
+  "id": "md:7735",
+  "store": "md",
+  "title": "Mxd by-223 - spazzola lisciante ricaricabile",
+  "fullTitle": "MXD BY-223 - SPAZZOLA LISCIANTE RICARICABILE",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Asciugacapelli e piastre",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 14.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16384-large_default/spazzola-ricaricabil-a-batteri.jpg"
+  ],
+  "features": [
+   "Spazzola Lisciante Ricaricabile MXD Wireless con Batteria 4000 mAh , Dimensioni: 2,6 × 4,5 × 21,4 cm"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102692",
+  "url": "https://webstore.mdspa.it/asciugacapelli-e-piastre/7735-spazzola-ricaricabil-a-batteri-8052239026926.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 14.9,
+  "maxPrice": 14.9
+ },
+ {
+  "id": "md:7734",
+  "store": "md",
+  "title": "Mxd scopa a vapore 1300w",
+  "fullTitle": "MXD SCOPA A VAPORE 1300W",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Aspirapolveri",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 49.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16390-large_default/scopa-a-vapore-con-accessori.jpg"
+  ],
+  "features": [
+   "Scopa a Vapore MXD 1300W con 12 Accessori e Serbatoio 450 ml, Dimensioni: 32,2 × 20,4 × 119,5 cm"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102723",
+  "url": "https://webstore.mdspa.it/aspirapolveri/7734-scopa-a-vapore-con-accessori-8052239027237.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 49.9,
+  "maxPrice": 49.9
+ },
+ {
+  "id": "md:7733",
+  "store": "md",
+  "title": "Mxd  by-818i -  asciugacapelli multifunzione",
+  "fullTitle": "MXD  BY-818I -  ASCIUGACAPELLI MULTIFUNZIONE",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Asciugacapelli e piastre",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 49.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16391-large_default/asciugacapelli-multifunzione.jpg"
+  ],
+  "features": [
+   "Asciugacapelli Multifunzione MXD 7 in 1 1500W con 7 Accessori, Dimensioni: 4,56 × 4,80 × 34,85 cm"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102690",
+  "url": "https://webstore.mdspa.it/asciugacapelli-e-piastre/7733-asciugacapelli-multifunzione-8052239026902.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 49.9,
+  "maxPrice": 49.9
+ },
+ {
+  "id": "md:7731",
+  "store": "md",
+  "title": "Tognana iridea - macchina caffè  a cialde grigio",
+  "fullTitle": "TOGNANA IRIDEA - MACCHINA CAFFÈ  A CIALDE GRIGIO",
+  "brand": "Tognana",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Macchine per Caffè",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 79,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16382-large_default/macchina-caffe-a-cialde-grig.jpg"
+  ],
+  "features": [
+   "Macchina Caffè Tognana Iridea Champagne a Cialde ESE 44 mm"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "172329",
+  "url": "https://webstore.mdspa.it/macchine-per-caffe/7731-macchina-caffe-a-cialde-grig-8056444632200.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 79,
+  "maxPrice": 79
+ },
+ {
+  "id": "md:7730",
+  "store": "md",
+  "title": "Tognana iridea - macchina caffè  a cialde verde",
+  "fullTitle": "TOGNANA IRIDEA - MACCHINA CAFFÈ  A CIALDE VERDE",
+  "brand": "Tognana",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Macchine per Caffè",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 79,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16393-large_default/macchina-caffe-a-cialde-verde.jpg"
+  ],
+  "features": [
+   "TOGNANA IRIDEA MACCHINA CAFFÈ A CIALDE - VERDE"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "172330",
+  "url": "https://webstore.mdspa.it/macchine-per-caffe/7730-macchina-caffe-a-cialde-verde-8056444632224.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 79,
+  "maxPrice": 79
+ },
+ {
+  "id": "md:7729",
+  "store": "md",
+  "title": "Friggitrice ad aria 11 lt 1800w",
+  "fullTitle": "ZEPHIR - FRIGGITRICE AD ARIA 11 LT 1800W",
+  "brand": "Zephir",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Friggitrici ad aria",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 59,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16394-large_default/friggitrici-ad-aria-11lt-1800w.jpg"
+  ],
+  "features": [
+   "Friggitrice ad Aria Zephir 11 Litri 1800W con Oblò e Display Touch , dimensioni prodotto ( 30x30x 31cm)"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "172385",
+  "url": "https://webstore.mdspa.it/friggitrici-ad-aria/7729-friggitrici-ad-aria-11lt-1800w-8019101731616.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 59,
+  "maxPrice": 59
+ },
+ {
+  "id": "md:7728",
+  "store": "md",
+  "title": "Batteria pentole 11 pezzi verde",
+  "fullTitle": "TOGNANA - BATTERIA PENTOLE 11 PEZZI VERDE",
+  "brand": "Tognana",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Pentole",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 69,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16395-large_default/batteria-11pz-tognana-colverd.jpg"
+  ],
+  "features": [
+   "Batteria Pentole Tognana Modulo 11 Pezzi adatta ad Induzione, colore verde"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "172284",
+  "url": "https://webstore.mdspa.it/pentole/7728-batteria-11pz-tognana-colverd-8056444603507.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 69,
+  "maxPrice": 69
+ },
+ {
+  "id": "md:7726",
+  "store": "md",
+  "title": "Mxd yb-2208a - ferro da stiro verticale a vapore",
+  "fullTitle": "MXD YB-2208A - FERRO DA STIRO VERTICALE A VAPORE",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Stiro e Cucito",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 29.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16398-large_default/ferro-da-stiro-verticale.jpg"
+  ],
+  "features": [
+   "Ferro da Stiro Verticale MXD 1650W con Vapore e Funzione Aspirazione , Dimensioni: 11,1 × 15 × 28,1 cm"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102720",
+  "url": "https://webstore.mdspa.it/stiro-e-cucito/7726-ferro-da-stiro-verticale-8052239027206.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 29.9,
+  "maxPrice": 29.9
+ },
+ {
+  "id": "md:7725",
+  "store": "md",
+  "title": "Tognana iridea - macchina caffè  a cialde  beige",
+  "fullTitle": "TOGNANA IRIDEA - MACCHINA CAFFÈ  A CIALDE  BEIGE",
+  "brand": "Tognana",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Macchine per Caffè",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 79,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16400-large_default/macchina-caffe-a-cialde-champ.jpg"
+  ],
+  "features": [
+   "Macchian del caffè Iridea, colore beige, cialde ESE44 MM"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "172328",
+  "url": "https://webstore.mdspa.it/macchine-per-caffe/7725-macchina-caffe-a-cialde-champ-8056444632187.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 79,
+  "maxPrice": 79
+ },
+ {
+  "id": "md:7724",
+  "store": "md",
+  "title": "Mxd by-852 -  asciugacapelli lisciante",
+  "fullTitle": "MXD BY-852 -  ASCIUGACAPELLI LISCIANTE",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Asciugacapelli e piastre",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 39.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16401-large_default/piastra-asciugacapelli-bldc.jpg"
+  ],
+  "features": [
+   "Asciugacapelli Lisciante 2 in 1 MXD 750W con Piastre in Ceramica"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102689",
+  "url": "https://webstore.mdspa.it/asciugacapelli-e-piastre/7724-piastra-asciugacapelli-bldc-8052239026896.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 39.9,
+  "maxPrice": 39.9
  },
  {
   "id": "md:7710",
@@ -28977,6 +29267,171 @@
   "maxPrice": 19.9
  },
  {
+  "id": "md:7691",
+  "store": "md",
+  "title": "Mxd macchina caffè americano domus elite 1,2 l",
+  "fullTitle": "MXD MACCHINA CAFFÈ AMERICANO DOMUS ELITE 1,2 L",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Macchine per Caffè",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 36.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16365-large_default/macchina-american-coffee-prem-.jpg"
+  ],
+  "features": [
+   "Macchina per Caffè Americano Domus Elite 1,2L , Caraffa in Vetro e Sistema Antigoccia Dimensioni: 37 x 22 x 27 cm Peso: 2,16 kg"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102744",
+  "url": "https://webstore.mdspa.it/macchine-per-caffe/7691-1246-macchina-american-coffee-prem--8052239027442.html#/18-colore-beige",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 36.9,
+  "maxPrice": 36.9
+ },
+ {
+  "id": "md:7690",
+  "store": "md",
+  "title": "Mxd bollitore elettrico domus elite 1,7 litri",
+  "fullTitle": "MXD BOLLITORE ELETTRICO DOMUS ELITE 1,7 LITRI",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Robot da Cucina",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 26.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16360-large_default/bollitore-premium-2200w.jpg"
+  ],
+  "features": [
+   "Bollitore Elettrico Domus Elite 1,7 Litri 2200W Acciaio Inox"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102740",
+  "url": "https://webstore.mdspa.it/robot-da-cucina/7690-1243-bollitore-premium-2200w-8052239027404.html#/18-colore-beige",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 26.9,
+  "maxPrice": 26.9
+ },
+ {
+  "id": "md:7689",
+  "store": "md",
+  "title": "Mxd tostapane elettrico domus elite colori vari",
+  "fullTitle": "MXD TOSTAPANE ELETTRICO DOMUS ELITE COLORI VARI",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Tostapane",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 29.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16355-large_default/tostapane-1050w.jpg"
+  ],
+  "features": [
+   "Tostapane Elettrico Domus Elite 2 Fette 1050W con Defrost e Reheat"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102736",
+  "url": "https://webstore.mdspa.it/tostapane/7689-1240-tostapane-1050w-8052239027367.html#/18-colore-beige",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 29.9,
+  "maxPrice": 29.9
+ },
+ {
+  "id": "md:7688",
+  "store": "md",
+  "title": "Mxd tostapane elettrico",
+  "fullTitle": "MXD TOSTAPANE ELETTRICO",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Tostapane",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 19.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16349-large_default/tostiera-750w.jpg"
+  ],
+  "features": [
+   "MXD Tostapane Elettrico 2 Fette Compatto"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102710",
+  "url": "https://webstore.mdspa.it/tostapane/7688-1236-tostiera-750w-8052239027107.html#/66-colore-arancio",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 19.9,
+  "maxPrice": 19.9
+ },
+ {
+  "id": "md:7687",
+  "store": "md",
+  "title": "Piastra per pancake",
+  "fullTitle": "MXD - PIASTRA PER PANCAKE",
+  "brand": "MXD",
+  "category": "Elettronica e Elettrodomestici",
+  "subcategory": "Robot da Cucina",
+  "department": "Elettronica e Elettrodomestici",
+  "price": 6.99,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16316-large_default/piastra-per-pancake.jpg"
+  ],
+  "features": [
+   "Piastra Elettrica per Pancake 350W Antiaderente in Alluminio e Bachelite"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "102705",
+  "url": "https://webstore.mdspa.it/robot-da-cucina/7687-1230-piastra-per-pancake-8052239027053.html#/319-colore-rosa",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 6.99,
+  "maxPrice": 6.99
+ },
+ {
   "id": "md:7686",
   "store": "md",
   "title": "Sistema stirante rapidvapor 2200w",
@@ -29196,7 +29651,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "102004",
-  "url": "https://webstore.mdspa.it/tostapane/7658-1197-tostapane-800w-8052239020047.html#/5-colore-nero",
+  "url": "https://webstore.mdspa.it/tostapane/7658-1198-tostapane-800w-8052239020047.html#/9-colore-bianco",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -30528,39 +30983,6 @@
   "maxPrice": 22.9
  },
  {
-  "id": "md:7246",
-  "store": "md",
-  "title": "Rasoio oneblade intimate",
-  "fullTitle": "PHILIPS - RASOIO ONEBLADE INTIMATE",
-  "brand": "Philips",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "Rasoi e regolabarba",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 22.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/14960-large_default/oneblade-intimate.jpg"
-  ],
-  "features": [
-   "Rasoio elettrico per depilazione intima Lama OneBlade SkinProtect a doppio taglio"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "171657",
-  "url": "https://webstore.mdspa.it/rasoi-e-regolabarba/7246-oneblade-intimate-8720689051866.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 22.9,
-  "maxPrice": 22.9
- },
- {
   "id": "md:7245",
   "store": "md",
   "title": "Rasoio oneblade face original",
@@ -30726,39 +31148,6 @@
   "maxPrice": 99
  },
  {
-  "id": "md:7220",
-  "store": "md",
-  "title": "Mxd forno elettrico 3in1 18lt 2000w nero",
-  "fullTitle": "MXD FORNO ELETTRICO 3IN1 18LT 2000W NERO",
-  "brand": "MXD",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "Forni a microonde ed elettrici",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 99.9,
-  "oldPrice": 128.999994,
-  "discountPct": 2,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/14826-large_default/forno-3-inn-1-16l-colnero.jpg"
-  ],
-  "features": [
-   "Forno elettrico, 3 in 1, friggitrice ad aria, pannello digitale, 5 programmi per pizza, 8 programmi preimpostati"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "189881",
-  "url": "https://webstore.mdspa.it/forni-a-microonde-ed-elettrici/7220-forno-3-inn-1-16l-colnero-8052239098817.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 99.9,
-  "maxPrice": 99.9
- },
- {
   "id": "md:7219",
   "store": "md",
   "title": "Forno elettrico 3in1 18lt 2000w crema",
@@ -30856,39 +31245,6 @@
   "timesSeen": 1,
   "minPrice": 99.9,
   "maxPrice": 99.9
- },
- {
-  "id": "md:7191",
-  "store": "md",
-  "title": "Philips bt3615/15 - regolabarba",
-  "fullTitle": "PHILIPS BT3615/15 - REGOLABARBA",
-  "brand": "Philips",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "Rasoi e regolabarba",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 22,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/14752-large_default/regolabarba-philips.jpg"
-  ],
-  "features": [
-   "Regolabarba con lame a punte arrotondate, posizioni 20 Larghezza della lama 2.0, Accessori USB-A (adattatore non incluso), spazzola per la pulizia"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "171652",
-  "url": "https://webstore.mdspa.it/rasoi-e-regolabarba/7191-regolabarba-philips-8720689029322.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 22,
-  "maxPrice": 22
  },
  {
   "id": "md:7188",
@@ -31176,7 +31532,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "189580",
-  "url": "https://webstore.mdspa.it/frullatori-e-mixer/7038-746-spremiagrumi-ovetto-8052239095809.html#/7-colore-arancione",
+  "url": "https://webstore.mdspa.it/frullatori-e-mixer/7038-748-spremiagrumi-ovetto-8052239095809.html#/40-colore-celeste",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -31275,7 +31631,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "189480",
-  "url": "https://webstore.mdspa.it/tostapane/7000-692-tostiera-750w-8052239094802.html#/18-colore-beige",
+  "url": "https://webstore.mdspa.it/tostapane/7000-689-tostiera-750w-8052239094802.html#/233-colore-rosa_pesca",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -31766,39 +32122,6 @@
   "maxPrice": 79.9
  },
  {
-  "id": "md:6465",
-  "store": "md",
-  "title": "Forno microonde vintage celeste",
-  "fullTitle": "MXD - FORNO MICROONDE VINTAGE CELESTE",
-  "brand": "MXD",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "Forni a microonde ed elettrici",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 59.9,
-  "oldPrice": 79.899996,
-  "discountPct": 2,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/2/7/9/4/12794-large_default.jpg"
-  ],
-  "features": [
-   "Microonde vintage design, capacità 17 lt, timer fino a 95min, funzione scongelamento, 7 funzioni di cottura preimpostate"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "187738",
-  "url": "https://webstore.mdspa.it/forni-a-microonde-ed-elettrici/6465-forno-microonde-vintage-celest-8052239077386.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 59.9,
-  "maxPrice": 59.9
- },
- {
   "id": "md:6463",
   "store": "md",
   "title": "Forno microonde vintage rosso",
@@ -31830,39 +32153,6 @@
   "timesSeen": 1,
   "minPrice": 59.9,
   "maxPrice": 59.9
- },
- {
-  "id": "md:6263",
-  "store": "md",
-  "title": "Mxd fh609 - termoventilatore vintage",
-  "fullTitle": "MXD FH609 - TERMOVENTILATORE VINTAGE",
-  "brand": "MXD",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "Stufe elettriche e a gas",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 12.99,
-  "oldPrice": 16.900001,
-  "discountPct": 391,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/2/3/1/8/12318-large_default.jpg"
-  ],
-  "features": [
-   "Termoventilatore vintage, Modello FH609, Due potenze di riscaldamento, Vento freddo, tiepido, caldo, Potenza 1700/2000W, Con interruttore antiribaltamento, Colori vari: rosso, bianco, celeste,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "188418",
-  "url": "https://webstore.mdspa.it/stufe-elettriche-e-a-gas/6263-196-termoventilat-vintage-fh-609-8052239084186.html#/1-colore-rosso",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 12.99,
-  "maxPrice": 12.99
  },
  {
   "id": "md:6262",
@@ -31929,39 +32219,6 @@
   "timesSeen": 1,
   "minPrice": 19.9,
   "maxPrice": 19.9
- },
- {
-  "id": "md:6053",
-  "store": "md",
-  "title": "Dyson airwrap™ complete long diffuse",
-  "fullTitle": "DYSON - DYSON AIRWRAP™ COMPLETE LONG DIFFUSE",
-  "brand": "Dyson",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "Asciugacapelli e piastre",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 479,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/1/9/2/0/11920-large_default.jpg"
-  ],
-  "features": [
-   "Tecnologia Dyson Airwrap™, 8 accessori inclusi, Cono Airwrap™ da 30mm, pre-styler lisciante Coanda"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "500070",
-  "url": "https://webstore.mdspa.it/asciugacapelli-e-piastre/6053-dyson-airwrap-complete-long-di-5025155099421.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 479,
-  "maxPrice": 479
  },
  {
   "id": "md:6004",
@@ -32336,7 +32593,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188967",
-  "url": "https://webstore.mdspa.it/informatica/7352-984-telecamera-smart-baby-monitor-8052239089679.html#/9-colore-bianco",
+  "url": "https://webstore.mdspa.it/informatica/7352-985-telecamera-smart-baby-monitor-8052239089679.html#/10-modello-rosa",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -32530,9 +32787,7 @@
    "https://static-webstore.mdspa.it/img/p/8/5/6/1/8561-large_default.jpg"
   ],
   "features": [
-   "Cavo HDMI maschio/maschio,",
-   "Lunghezza 20 metri,",
-   "Colore nero,"
+   "Cavo HDMI maschio/maschio, Lunghezza 20 metri, Colore nero,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "158962",
@@ -32600,9 +32855,7 @@
    "https://static-webstore.mdspa.it/img/p/8/5/5/8/8558-large_default.jpg"
   ],
   "features": [
-   "Connettore HDMI femmina,",
-   "Per prolungare 2 cavi HDMI,",
-   "Colore nero,"
+   "Connettore HDMI femmina, Per prolungare 2 cavi HDMI, Colore nero,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "158961",
@@ -32758,7 +33011,7 @@
   "category": "Elettronica e Elettrodomestici",
   "subcategory": "SMART TV Qled",
   "department": "Elettronica e Elettrodomestici",
-  "price": 129.9,
+  "price": 169,
   "oldPrice": null,
   "discountPct": null,
   "basePrice": null,
@@ -32780,7 +33033,7 @@
   "firstSeen": "2026-12-04",
   "timesSeen": 1,
   "minPrice": 129.9,
-  "maxPrice": 129.9
+  "maxPrice": 169
  },
  {
   "id": "md:7669",
@@ -32882,39 +33135,6 @@
   "maxPrice": 29.9
  },
  {
-  "id": "md:7428",
-  "store": "md",
-  "title": "Akai aktv507qei  - smart tv qled 50'' uhd",
-  "fullTitle": "AKAI AKTV507QEI  - SMART TV QLED 50'' UHD",
-  "brand": "AKAI",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "SMART TV Qled",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 259,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/15529-large_default/tv-50smart-uhd-aktv507qe.jpg"
-  ],
-  "features": [
-   "Smart tv Qled 50 pollici, DVB-T2/S2, 3840 × 2160 (UHD) 4k"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "500282",
-  "url": "https://webstore.mdspa.it/smart-tv-qled/7428-tv-50smart-uhd-aktv507qe-8052595951610.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 259,
-  "maxPrice": 259
- },
- {
   "id": "md:7413",
   "store": "md",
   "title": "Wetrade - speaker/sveglia digitale",
@@ -32979,39 +33199,6 @@
   "timesSeen": 1,
   "minPrice": 4.99,
   "maxPrice": 4.99
- },
- {
-  "id": "md:7092",
-  "store": "md",
-  "title": "Giradischi valigetta retro'",
-  "fullTitle": "GIRADISCHI VALIGETTA RETRO'",
-  "brand": "MXD",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "Radio e giradischi",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 69.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/14412-large_default/giradischi-valigetta-retro-.jpg"
-  ],
-  "features": [
-   "Giradischi valigetta retro’ 33–45–78 giri wireless audio usb e sd recorder let"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "145885",
-  "url": "https://webstore.mdspa.it/radio-e-giradischi/7092-giradischi-valigetta-retro--8002829810343.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 69.9,
-  "maxPrice": 69.9
  },
  {
   "id": "md:7064",
@@ -33149,39 +33336,6 @@
   "timesSeen": 1,
   "minPrice": 14.9,
   "maxPrice": 14.9
- },
- {
-  "id": "md:5692",
-  "store": "md",
-  "title": "Akai bth14g - cuffie gaming con microfono",
-  "fullTitle": "AKAI BTH14G - CUFFIE GAMING CON MICROFONO",
-  "brand": "AKAI",
-  "category": "Elettronica e Elettrodomestici",
-  "subcategory": "Cuffie e auricolari",
-  "department": "Elettronica e Elettrodomestici",
-  "price": 11.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/1/0/5/7/11057-large_default.jpg"
-  ],
-  "features": [
-   "Cuffie gaming, Microfono, con luci led, colori assortiti, Regolazione del volume, Regolabile verticalmente, Lunghezza Cavo: 180 cm (3.5 mm Jack + USB ),"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "143627",
-  "url": "https://webstore.mdspa.it/cuffie-e-auricolari/5692-cuffie-gaming-bth14g-8056746666873.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 11.9,
-  "maxPrice": 11.9
  },
  {
   "id": "md:5484",
@@ -33344,6 +33498,39 @@
   "maxPrice": 9.99
  },
  {
+  "id": "md:7727",
+  "store": "md",
+  "title": "Batteria pentole 11 pezzi grigio",
+  "fullTitle": "TOGNANA- BATTERIA PENTOLE 11 PEZZI GRIGIO",
+  "brand": "Tognana",
+  "category": "Casa e Arredo",
+  "subcategory": "Pentole",
+  "department": "Casa e Arredo",
+  "price": 69,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16397-large_default/batteria-11pz-tognana-colgrig.jpg"
+  ],
+  "features": [
+   "Batteria Pentole Tognana Modulo 11 Pezzi Grigio per Induzione"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "172285",
+  "url": "https://webstore.mdspa.it/pentole/7727-batteria-11pz-tognana-colgrig-8056444603521.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 69,
+  "maxPrice": 69
+ },
+ {
   "id": "md:7708",
   "store": "md",
   "title": "Pentola con cestello 20cm",
@@ -33375,138 +33562,6 @@
   "timesSeen": 1,
   "minPrice": 5.99,
   "maxPrice": 5.99
- },
- {
-  "id": "md:7706",
-  "store": "md",
-  "title": "Piatti natale rossi 18pz",
-  "fullTitle": "MD CASA - PIATTI NATALE ROSSI 18PZ",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Accessori Tavola",
-  "department": "Casa e Arredo",
-  "price": 22.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/16331-large_default/piatti-natale-rossi-18pz.jpg"
-  ],
-  "features": [
-   "Sei piatti di Natale 18 pezzi"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "172129",
-  "url": "https://webstore.mdspa.it/accessori-tavola/7706-piatti-natale-rossi-18pz-8019959199156.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 22.9,
-  "maxPrice": 22.9
- },
- {
-  "id": "md:7705",
-  "store": "md",
-  "title": "Piatti natale 18pz",
-  "fullTitle": "MD CASA - PIATTI NATALE 18PZ",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Tavola di Natale",
-  "department": "Casa e Arredo",
-  "price": 22.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/16333-large_default/piatti-natale-18pz.jpg"
-  ],
-  "features": [
-   "Set piatti di Natale 18 pezzi"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "172128",
-  "url": "https://webstore.mdspa.it/tavola-di-natale/7705-piatti-natale-18pz-8019959133501.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 22.9,
-  "maxPrice": 22.9
- },
- {
-  "id": "md:7704",
-  "store": "md",
-  "title": "Set6 bicchieri 270ml con 6 bicchieri 340ml",
-  "fullTitle": "SET6 BICCHIERI 270ML CON 6 BICCHIERI 340ML",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Accessori Tavola",
-  "department": "Casa e Arredo",
-  "price": 13.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/16325-large_default/set6-bicch270ml6-bicch340ml.jpg"
-  ],
-  "features": [
-   "Set 12 Bicchieri Rossi 270 ml e 340 ml per Acqua e Bevande"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "171941",
-  "url": "https://webstore.mdspa.it/accessori-tavola/7704-set6-bicch270ml6-bicch340ml-8056159249847.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 13.9,
-  "maxPrice": 13.9
- },
- {
-  "id": "md:7703",
-  "store": "md",
-  "title": "Set 6 bicchieri 340ml rossi",
-  "fullTitle": "SET 6 BICCHIERI 340ML ROSSI",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Accessori Tavola",
-  "department": "Casa e Arredo",
-  "price": 4.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/16324-large_default/set-6-bicchieri-340ml-rossi.jpg"
-  ],
-  "features": [
-   "Set bicchieri, colore rosso, 340 ml"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "171939",
-  "url": "https://webstore.mdspa.it/accessori-tavola/7703-set-6-bicchieri-340ml-rossi-8056159240455.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 4.99,
-  "maxPrice": 4.99
  },
  {
   "id": "md:7638",
@@ -33563,7 +33618,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "102828",
-  "url": "https://webstore.mdspa.it/pentole/7637-1123-casseruola-c-manico-d-18-8052239028289.html#/9-colore-bianco",
+  "url": "https://webstore.mdspa.it/pentole/7637-1121-casseruola-c-manico-d-18-8052239028289.html#/7-colore-arancione",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -33674,39 +33729,6 @@
   "maxPrice": 11.9
  },
  {
-  "id": "md:7630",
-  "store": "md",
-  "title": "Diffusore essenze 180ml",
-  "fullTitle": "KOOPER - DIFFUSORE ESSENZE 180ML",
-  "brand": "Kooper",
-  "category": "Casa e Arredo",
-  "subcategory": "Organizzazione e Pulizia Casa",
-  "department": "Casa e Arredo",
-  "price": 9.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/16120-large_default/diffusore-essenze-180ml.jpg"
-  ],
-  "features": [
-   "Diffusore di essenze Kooper In ABS e plastica (PP) Con led Funzione RGB: 7 colori Capacità 180 ml"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "145832",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/7630-diffusore-essenze-180ml-8056159234539.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 9.99,
-  "maxPrice": 9.99
- },
- {
   "id": "md:7624",
   "store": "md",
   "title": "Stendibiancheria a ombrello",
@@ -33762,39 +33784,6 @@
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "102718",
   "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/7621-stendino-allungabile-107-180cm-8052239027183.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 29.9,
-  "maxPrice": 29.9
- },
- {
-  "id": "md:7610",
-  "store": "md",
-  "title": "Pouf colore grigio perla",
-  "fullTitle": "MD CASA - POUF COLORE GRIGIO PERLA",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Mobili",
-  "department": "Casa e Arredo",
-  "price": 29.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/16016-large_default/pouf-colore-grigio-perla.jpg"
-  ],
-  "features": [
-   "Pouf morbido colore grigio perla, Rivestimento in tessuto morbido, Portata massima: 100 kg, Dimensioni: 44,5×44,5×41 cm"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "102727",
-  "url": "https://webstore.mdspa.it/mobili/7610-pouf-colore-grigio-perla-8052239027275.html",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -34025,7 +34014,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "102579",
-  "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/7548-1044-quadro-canvas-30x40cm-8052239025790.html#/308-modello-spritz",
+  "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/7548-1045-quadro-canvas-30x40cm-8052239025790.html#/309-modello-mojito",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -34299,39 +34288,6 @@
   "timesSeen": 1,
   "minPrice": 7.99,
   "maxPrice": 7.99
- },
- {
-  "id": "md:7472",
-  "store": "md",
-  "title": "Set accessori bagno 3pz",
-  "fullTitle": "SET ACCESSORI BAGNO 3PZ",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Accessori e arredo bagno",
-  "department": "Casa e Arredo",
-  "price": 9.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/15678-large_default/set-bagno-rb24356-set3.jpg"
-  ],
-  "features": [
-   "Set accessori bagno, 3 pezzi, dispencer sapone, bichciere, vassoio"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "102157",
-  "url": "https://webstore.mdspa.it/accessori-e-arredo-bagno/7472-set-bagno-rb24356-set3-8052239021570.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 9.99,
-  "maxPrice": 9.99
  },
  {
   "id": "md:7464",
@@ -34738,9 +34694,9 @@
   "category": "Casa e Arredo",
   "subcategory": "Fioriere, vasi e sottovasi",
   "department": "Casa e Arredo",
-  "price": 12.9,
-  "oldPrice": 14.899994,
-  "discountPct": 200,
+  "price": 19.9,
+  "oldPrice": null,
+  "discountPct": null,
   "basePrice": null,
   "packaging": null,
   "images": [
@@ -34751,49 +34707,16 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "102202",
-  "url": "https://webstore.mdspa.it/fioriere-vasi-e-sottovasi/7344-958-vaso-con-base-in-metallo-d-31-8052239022027.html#/295-colore-ocra",
+  "url": "https://webstore.mdspa.it/fioriere-vasi-e-sottovasi/7344-961-vaso-con-base-in-metallo-d-31-8052239022027.html#/10-modello-rosa",
   "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
+  "availabilityType": "CATALOG",
   "onlineAvailable": true,
   "validFrom": null,
   "validUntil": null,
   "firstSeen": "2026-12-04",
   "timesSeen": 1,
   "minPrice": 12.9,
-  "maxPrice": 12.9
- },
- {
-  "id": "md:7343",
-  "store": "md",
-  "title": "Set vasi con supporto 3pz metallo",
-  "fullTitle": "MD CASA - SET VASI CON SUPPORTO 3PZ METALLO",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Fioriere, vasi e sottovasi",
-  "department": "Casa e Arredo",
-  "price": 10.9,
-  "oldPrice": 14.899994,
-  "discountPct": 400,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/15372-large_default/vasi-c-supporto-set-3pz-metall.jpg"
-  ],
-  "features": [
-   "Set Sottovasi con Supporto 3 Pezzi Portavasi in Ferro Verniciato, Design Moderno"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "102197",
-  "url": "https://webstore.mdspa.it/fioriere-vasi-e-sottovasi/7343-1285-vasi-c-supporto-set-3pz-metall-8052239021976.html#/109-colore-terra",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 10.9,
-  "maxPrice": 10.9
+  "maxPrice": 19.9
  },
  {
   "id": "md:7342",
@@ -34883,7 +34806,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "189912",
-  "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/7329-937-cesta-velvet-36x24x22cm-8052239099128.html#/4-modello-blu",
+  "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/7329-938-cesta-velvet-36x24x22cm-8052239099128.html#/185-colore-senape",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -34926,39 +34849,6 @@
   "timesSeen": 1,
   "minPrice": 9.99,
   "maxPrice": 9.99
- },
- {
-  "id": "md:7317",
-  "store": "md",
-  "title": "Porta asciugamani in ferro battuto",
-  "fullTitle": "MD CASA - PORTA ASCIUGAMANI IN FERRO BATTUTO",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Accessori e arredo bagno",
-  "department": "Casa e Arredo",
-  "price": 15.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/15176-large_default/porta-asciugamani-ferro-battut.jpg"
-  ],
-  "features": [
-   "Portasciugamani, materiale in ferro battuto, colore bianco, dimensioni prodotto 55x33x88CM"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "171580",
-  "url": "https://webstore.mdspa.it/accessori-e-arredo-bagno/7317-porta-asciugamani-ferro-battut-8056159219864.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 15.99,
-  "maxPrice": 15.99
  },
  {
   "id": "md:7306",
@@ -35808,39 +35698,6 @@
   "maxPrice": 49.9
  },
  {
-  "id": "md:7263",
-  "store": "md",
-  "title": "Profumatore per ambienti 1lt",
-  "fullTitle": "PROFUMATORE PER AMBIENTI 1LT",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Oggettistica e complementi d'arredo",
-  "department": "Casa e Arredo",
-  "price": 16.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/15035-large_default/profumatore-per-ambienti-1l.jpg"
-  ],
-  "features": [
-   "Profumatore per ambiente, materiale in vetro, capacità 1lt, varie fragranze"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "189862",
-  "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/7263-903-profumatore-per-ambienti-1l-8052239098626.html#/282-modello-legni_aromatici",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 16.9,
-  "maxPrice": 16.9
- },
- {
   "id": "md:7257",
   "store": "md",
   "title": "Contenitori freezer box set 4pz",
@@ -36028,39 +35885,6 @@
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "171615",
   "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/7236-box-sottoletto-lt28-col-verde-8004459018908.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 6.99,
-  "maxPrice": 6.99
- },
- {
-  "id": "md:7235",
-  "store": "md",
-  "title": "Box sottoletto 28lt crema",
-  "fullTitle": "MD CASA - BOX SOTTOLETTO 28LT CREMA",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Organizzazione e Pulizia Casa",
-  "department": "Casa e Arredo",
-  "price": 6.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/14953-large_default/box-sottoletto-lt28-col-crema.jpg"
-  ],
-  "features": [
-   "Box sottoletto, colore crema, capacità 28litri"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "171614",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/7235-box-sottoletto-lt28-col-crema-8004459018892.html",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -36666,6 +36490,39 @@
   "maxPrice": 12
  },
  {
+  "id": "md:7032",
+  "store": "md",
+  "title": "Set posate 24 pezzi",
+  "fullTitle": "MD CASA - SET POSATE 24 PEZZI",
+  "brand": "Md Casa",
+  "category": "Casa e Arredo",
+  "subcategory": "Accessori Tavola",
+  "department": "Casa e Arredo",
+  "price": 14.9,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/16418-large_default/posate-set-24-pezzi.jpg"
+  ],
+  "features": [
+   "SET POSATE MD CASA 24 PEZZI IN ACCIAIO INOX CON MANICI IN PLASTICA"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "189558",
+  "url": "https://webstore.mdspa.it/accessori-tavola/7032-725-posate-set-24-pezzi-8052239095588.html#/3-colore-giallo",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 14.9,
+  "maxPrice": 14.9
+ },
+ {
   "id": "md:7012",
   "store": "md",
   "title": "Divano letto 2 posti grigio",
@@ -36885,7 +36742,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "189644",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/7004-705-cesto-rifiuti-ovale-5l-8052239096448.html#/5-colore-nero",
+  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/7004-708-cesto-rifiuti-ovale-5l-8052239096448.html#/10-modello-rosa",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -36918,7 +36775,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "189588",
-  "url": "https://webstore.mdspa.it/tavoli-sedie-e-lettini/6992-682-sedia-in-alluminio-4-posizioni-8052239095885.html#/80-colore-tortora",
+  "url": "https://webstore.mdspa.it/tavoli-sedie-e-lettini/6992-681-sedia-in-alluminio-4-posizioni-8052239095885.html#/1-colore-rosso",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -37019,7 +36876,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188810",
-  "url": "https://webstore.mdspa.it/illuminazione/6985-663-luce-led-da-appoggio-8052239088108.html#/225-modello-papera",
+  "url": "https://webstore.mdspa.it/illuminazione/6985-664-luce-led-da-appoggio-8052239088108.html#/226-modello-papero",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -37072,9 +36929,9 @@
   "category": "Casa e Arredo",
   "subcategory": "Oggettistica e complementi d'arredo",
   "department": "Casa e Arredo",
-  "price": 169.9,
-  "oldPrice": null,
-  "discountPct": null,
+  "price": 149.9,
+  "oldPrice": 169.900006,
+  "discountPct": 2,
   "basePrice": null,
   "packaging": null,
   "images": [
@@ -37087,13 +36944,13 @@
   "ian": "189567",
   "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/6981-poltrona-fr22001-8052239095670.html",
   "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
+  "availabilityType": "PROMO",
   "onlineAvailable": true,
   "validFrom": null,
   "validUntil": null,
   "firstSeen": "2026-12-04",
   "timesSeen": 1,
-  "minPrice": 169.9,
+  "minPrice": 149.9,
   "maxPrice": 169.9
  },
  {
@@ -37326,39 +37183,6 @@
   "timesSeen": 1,
   "minPrice": 29.9,
   "maxPrice": 29.9
- },
- {
-  "id": "md:6932",
-  "store": "md",
-  "title": "Set calici cocktail in acciaio 2pz",
-  "fullTitle": "SET CALICI COCKTAIL IN ACCIAIO 2PZ",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Accessori Tavola",
-  "department": "Casa e Arredo",
-  "price": 7.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/13944-large_default/calici-cocktail-acciaio-2pz.jpg"
-  ],
-  "features": [
-   "Set calici, in acciaio, 2 pezzi, 430 ml, dimensioni 11,5x16h cm"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "189477",
-  "url": "https://webstore.mdspa.it/accessori-tavola/6932-calici-cocktail-acciaio-2pz-8052239094772.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 7.99,
-  "maxPrice": 7.99
  },
  {
   "id": "md:6931",
@@ -37699,9 +37523,9 @@
   "category": "Casa e Arredo",
   "subcategory": "Accessori Tavola",
   "department": "Casa e Arredo",
-  "price": 2.99,
-  "oldPrice": null,
-  "discountPct": null,
+  "price": 2.09,
+  "oldPrice": 2.99,
+  "discountPct": 90,
   "basePrice": null,
   "packaging": null,
   "images": [
@@ -37712,15 +37536,15 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "187631",
-  "url": "https://webstore.mdspa.it/accessori-tavola/6909-614-bicchieri-4pz-tropical-8052239076310.html#/177-modello-anguria",
+  "url": "https://webstore.mdspa.it/accessori-tavola/6909-615-bicchieri-4pz-tropical-8052239076310.html#/210-modello-limone",
   "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
+  "availabilityType": "PROMO",
   "onlineAvailable": true,
   "validFrom": null,
   "validUntil": null,
   "firstSeen": "2026-12-04",
   "timesSeen": 1,
-  "minPrice": 2.99,
+  "minPrice": 2.09,
   "maxPrice": 2.99
  },
  {
@@ -38110,9 +37934,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/5/4/9/13549-large_default.jpg"
   ],
   "features": [
-   "Vaso righe,",
-   "Colori vari: rosso - bianco - blu - grigio - viola*,",
-   "Dimensioni 14x30 cm,",
+   "Vaso righe, Colori vari: rosso - bianco - blu - grigio - viola*, Dimensioni 14x30 cm,",
    "*Specificare nelle note, al momento dell'acquisto, il colore e la fantasia desiderata! In caso di indisponibilità di magazzino, verrà spedita un colore casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -38448,11 +38270,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/4/7/6/13476-large_default.jpg"
   ],
   "features": [
-   "Posate,",
-   "12 pezzi,",
-   "Materiale in plastica,",
-   "Con astuccio,",
-   "Colori vari*,",
+   "Posate, 12 pezzi, Materiale in plastica, Con astuccio, Colori vari*,",
    "*Specificare nelle note, al momento dell'acquisto, il colore e la fantasia desiderata! In caso di indisponibilità di magazzino, verrà spedita una fantasia casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -38654,8 +38472,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/3/2/1/13321-large_default.jpg"
   ],
   "features": [
-   "Sale e pepe,",
-   "2 pezzi,"
+   "Sale e pepe, 2 pezzi,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "189385",
@@ -38688,8 +38505,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/3/2/0/13320-large_default.jpg"
   ],
   "features": [
-   "Graticola rete bombata,",
-   "Dimensioni 27x27 cm,"
+   "Graticola rete bombata, Dimensioni 27x27 cm,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "152082",
@@ -38760,10 +38576,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/3/1/8/13318-large_default.jpg"
   ],
   "features": [
-   "Barattolo raimbow,",
-   "Materiale in vetro e coperchio in plastica,",
-   "Capacità 660 ml,",
-   "Colori coperchio vari: verde - viola - beige - bianco*,",
+   "Barattolo raimbow, Materiale in vetro e coperchio in plastica, Capacità 660 ml, Colori coperchio vari: verde - viola - beige - bianco*,",
    "*Specificare nelle note al momento dell'acquisto il colore desiderato. In caso di indisponibilità di magazzino verrà spedito un colore casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -38797,9 +38610,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/3/1/7/13317-large_default.jpg"
   ],
   "features": [
-   "Aspirabriciole manuale,",
-   "Colore bianco,",
-   "In plastica,"
+   "Aspirabriciole manuale, Colore bianco, In plastica,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "189378",
@@ -38972,7 +38783,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188695",
-  "url": "https://webstore.mdspa.it/accessori-tavola/6665-426-posate-set-24pz-8052239086951.html#/9-colore-bianco",
+  "url": "https://webstore.mdspa.it/accessori-tavola/6665-427-posate-set-24pz-8052239086951.html#/10-modello-rosa",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -39204,9 +39015,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/1/9/0/13190-large_default.jpg"
   ],
   "features": [
-   "Cestino intrecciato,",
-   "legno di pioppo,",
-   "Dimensioni 21X18X9.5CM,"
+   "Cestino intrecciato, legno di pioppo, Dimensioni 21X18X9.5CM,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188719",
@@ -39272,10 +39081,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/1/8/2/13182-large_default.jpg"
   ],
   "features": [
-   "Set coltelli,",
-   "5 pezzi,",
-   "Con affilacoltelli,",
-   "Coltello da chef per affettare, per pane e multiuso,"
+   "Set coltelli, 5 pezzi, Con affilacoltelli, Coltello da chef per affettare, per pane e multiuso,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188684",
@@ -39324,39 +39130,6 @@
   "maxPrice": 1.99
  },
  {
-  "id": "md:6625",
-  "store": "md",
-  "title": "Stendino crono 20mt",
-  "fullTitle": "VILEDA - STENDINO CRONO 20MT",
-  "brand": "Vileda",
-  "category": "Casa e Arredo",
-  "subcategory": "Organizzazione e Pulizia Casa",
-  "department": "Casa e Arredo",
-  "price": 22,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/3/1/7/2/13172-large_default.jpg"
-  ],
-  "features": [
-   "Stendino crono, Materiale Metallo, Fili xxl antipiega, Ruote per il trasporto, Dimensioni del prodotto 5P x 55,5l x 129H cm, Dimensioni 20 metri,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "145512",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6625-stendino-vileda-crono-mt-20-4023103244283.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 22,
-  "maxPrice": 22
- },
- {
   "id": "md:6624",
   "store": "md",
   "title": "Forbici colori vari",
@@ -39391,40 +39164,6 @@
   "maxPrice": 1.99
  },
  {
-  "id": "md:6619",
-  "store": "md",
-  "title": "Rostiera smart cook 30cm",
-  "fullTitle": "ROSTIERA SMART COOK 30CM",
-  "brand": "Accademia Mugnano",
-  "category": "Casa e Arredo",
-  "subcategory": "Pentole",
-  "department": "Casa e Arredo",
-  "price": 3.99,
-  "oldPrice": 4.989995,
-  "discountPct": 100,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/3/1/6/4/13164-large_default.jpg"
-  ],
-  "features": [
-   "Rostiera smart cook,",
-   "Dimensioni 30 cm,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "145656",
-  "url": "https://webstore.mdspa.it/pentole/6619-rostiera-cm-30-smart-cook-8059391049657.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 3.99,
-  "maxPrice": 3.99
- },
- {
   "id": "md:6605",
   "store": "md",
   "title": "Tosasiepe manuale per giardino",
@@ -39442,8 +39181,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/1/1/2/13112-large_default.jpg"
   ],
   "features": [
-   "Tosasiepe manuale,",
-   "Dimensioni 33x12 cm,"
+   "Tosasiepe manuale, Dimensioni 33x12 cm,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188885",
@@ -39579,9 +39317,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/1/0/7/13107-large_default.jpg"
   ],
   "features": [
-   "Set giardinaggio,",
-   "3 pezzi,",
-   "Materiale in plastica,"
+   "Set giardinaggio, 3 pezzi, Materiale in plastica,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188886",
@@ -39723,7 +39459,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188633",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6565-1150-beauty-case-kc1001-8052239086333.html#/319-colore-rosa",
+  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6565-348-beauty-case-kc1001-8052239086333.html#/111-colore-blu_navy",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -39756,7 +39492,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188574",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6560-330-secchio-pet-food-16x20cm-8052239085749.html#/2-colore-verde",
+  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6560-333-secchio-pet-food-16x20cm-8052239085749.html#/1-colore-rosso",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -39789,7 +39525,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188569",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6559-326-cest-rifiuti-acciaio-22x23cm-8052239085695.html#/2-colore-verde",
+  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6559-327-cest-rifiuti-acciaio-22x23cm-8052239085695.html#/9-colore-bianco",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -40160,9 +39896,7 @@
    "https://static-webstore.mdspa.it/img/p/1/2/8/5/9/12859-large_default.jpg"
   ],
   "features": [
-   "Secchio graduato,",
-   "Capacità 8 litri,",
-   "Colori vari*,",
+   "Secchio graduato, Capacità 8 litri, Colori vari*,",
    "*specifica nella note al momento dell'acquisto il colore desiderato. In caso di indisponibiltà di magazzino verrà spedito un colore casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -40196,9 +39930,7 @@
    "https://static-webstore.mdspa.it/img/p/1/2/8/5/2/12852-large_default.jpg"
   ],
   "features": [
-   "Mattonella decorativa,",
-   "Fantasie varie*,",
-   "Dimensioni 11x11 cm,",
+   "Mattonella decorativa, Fantasie varie*, Dimensioni 11x11 cm,",
    "*Specificare nelle note al momento dell'acquisto la fantasia desiderata. In caso di indisponibilità di magazzino verrà spedita una fantasia casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -40232,9 +39964,7 @@
    "https://static-webstore.mdspa.it/img/p/1/2/8/4/6/12846-large_default.jpg"
   ],
   "features": [
-   "Set barattolini spezie,",
-   "2 pezzi,",
-   "Materiale in vetro,"
+   "Set barattolini spezie, 2 pezzi, Materiale in vetro,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188707",
@@ -40399,11 +40129,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/4/0/7/13407-large_default.jpg"
   ],
   "features": [
-   "Mamù Cookware,",
-   "Padella blackstone,",
-   "Materiale: Antiaderente resistente ad alte temperature,",
-   "Diametro: Ø 30 cm,",
-   "Finitura: nero,"
+   "Mamù Cookware, Padella blackstone, Materiale: Antiaderente resistente ad alte temperature, Diametro: Ø 30 cm, Finitura: nero,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "145645",
@@ -40436,8 +40162,7 @@
    "https://static-webstore.mdspa.it/img/p/1/2/7/9/1/12791-large_default.jpg"
   ],
   "features": [
-   "Padella black stone alta,",
-   "Diamentro 20 cm,"
+   "Padella black stone alta, Diamentro 20 cm,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "143714",
@@ -40470,10 +40195,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/6/3/5/13635-large_default.jpg"
   ],
   "features": [
-   "Padella bicottura,",
-   "Black stone,",
-   "Antiaderente,",
-   "Diamentro 28 cm,"
+   "Padella bicottura, Black stone, Antiaderente, Diamentro 28 cm,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "145644",
@@ -40605,9 +40327,7 @@
    "https://static-webstore.mdspa.it/img/p/1/2/7/4/0/12740-large_default.jpg"
   ],
   "features": [
-   "Stendino aurora,",
-   "Materiale in metallo,",
-   "18 metri,"
+   "Stendino aurora, Materiale in metallo, 18 metri,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188929",
@@ -40739,10 +40459,7 @@
    "https://static-webstore.mdspa.it/img/p/1/2/6/9/0/12690-large_default.jpg"
   ],
   "features": [
-   "Bicchiere per acqua,",
-   "Capacità 300 ml,",
-   "Colore rosso,",
-   "Materiale in plastica,"
+   "Bicchiere per acqua, Capacità 300 ml, Colore rosso, Materiale in plastica,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188405",
@@ -40791,39 +40508,6 @@
   "timesSeen": 1,
   "minPrice": 3.99,
   "maxPrice": 3.99
- },
- {
-  "id": "md:6378",
-  "store": "md",
-  "title": "Tovaglia stampata da 16 persone",
-  "fullTitle": "AMO LA CASA - TOVAGLIA STAMPATA DA 16 PERSONE",
-  "brand": "Amo La Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Tessile cucina",
-  "department": "Casa e Arredo",
-  "price": 9.99,
-  "oldPrice": 12.000005,
-  "discountPct": 201,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/2/6/5/5/12655-large_default.jpg"
-  ],
-  "features": [
-   "Tovaglia, 16 persone, Dimesioni 140x320 cm,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "144019",
-  "url": "https://webstore.mdspa.it/tessile-cucina/6378-tovaglia-stampata-da-16-person-8028558566641.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 9.99,
-  "maxPrice": 9.99
  },
  {
   "id": "md:6372",
@@ -41047,7 +40731,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "187882",
-  "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/6320-208-candelabro-h-19cm-8052239078826.html#/2-colore-verde",
+  "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/6320-1143-candelabro-h-19cm-8052239078826.html#/319-colore-rosa",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -41113,7 +40797,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188375",
-  "url": "https://webstore.mdspa.it/casa-e-giardino/6234-125-multi-scomparto-disney-30x90-8001410091697.html#/44-modello-modello_1",
+  "url": "https://webstore.mdspa.it/casa-e-giardino/6234-126-multi-scomparto-disney-30x90-8001410091697.html#/45-modello-modello_2",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -41146,7 +40830,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188374",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6233-123-pop-up-tondo-diney-d38xh50-8001410091680.html#/44-modello-modello_1",
+  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6233-124-pop-up-tondo-diney-d38xh50-8001410091680.html#/45-modello-modello_2",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -41179,7 +40863,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188373",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6232-121-multi-tasche-disney-38x65-8001410091673.html#/44-modello-modello_1",
+  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6232-122-multi-tasche-disney-38x65-8001410091673.html#/45-modello-modello_2",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -41199,9 +40883,9 @@
   "category": "Casa e Arredo",
   "subcategory": "Organizzazione e Pulizia Casa",
   "department": "Casa e Arredo",
-  "price": 4.99,
-  "oldPrice": 6.990002,
-  "discountPct": 200,
+  "price": 6.99,
+  "oldPrice": null,
+  "discountPct": null,
   "basePrice": null,
   "packaging": null,
   "images": [
@@ -41212,16 +40896,16 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188372",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6231-120-portagiochi-tondo-disney-8001410091680.html#/45-modello-modello_2",
+  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/6231-119-portagiochi-tondo-disney-8001410091680.html#/44-modello-modello_1",
   "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
+  "availabilityType": "CATALOG",
   "onlineAvailable": true,
   "validFrom": null,
   "validUntil": null,
   "firstSeen": "2026-12-04",
   "timesSeen": 1,
   "minPrice": 4.99,
-  "maxPrice": 4.99
+  "maxPrice": 6.99
  },
  {
   "id": "md:6230",
@@ -41255,39 +40939,6 @@
   "timesSeen": 1,
   "minPrice": 3.49,
   "maxPrice": 3.49
- },
- {
-  "id": "md:6223",
-  "store": "md",
-  "title": "Tappeto con stampe digitali 120x170",
-  "fullTitle": "MD CASA - TAPPETO CON STAMPE DIGITALI 120X170",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Oggettistica e complementi d'arredo",
-  "department": "Casa e Arredo",
-  "price": 18.9,
-  "oldPrice": 24.900005,
-  "discountPct": 600,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/2/3/2/0/12320-large_default.jpg"
-  ],
-  "features": [
-   "Tappeto, Fantasie stampe digitali, Dimensioni 120x170 cm,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "188367",
-  "url": "https://webstore.mdspa.it/oggettistica-e-complementi-d-arredo/6223-114-tappeto-120x170-c-stampe-digit-8052239083677.html#/41-fantasia-fantasia_1",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 18.9,
-  "maxPrice": 18.9
  },
  {
   "id": "md:6215",
@@ -41340,11 +40991,7 @@
    "https://static-webstore.mdspa.it/img/p/1/2/2/0/8/12208-large_default.jpg"
   ],
   "features": [
-   "Padella,",
-   "Con fondo per piano cottura ad induzione,",
-   "Materiale in alluminio puro 99%,",
-   "Spessore 4,6 cm,",
-   "Diametro 28 cm,"
+   "Padella, Con fondo per piano cottura ad induzione, Materiale in alluminio puro 99%, Spessore 4,6 cm, Diametro 28 cm,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "145156",
@@ -41424,6 +41071,39 @@
   "timesSeen": 1,
   "minPrice": 19.9,
   "maxPrice": 19.9
+ },
+ {
+  "id": "md:6146",
+  "store": "md",
+  "title": "Guanciale saponetta memory h13",
+  "fullTitle": "GUANCIALE SAPONETTA MEMORY H13",
+  "brand": "MD",
+  "category": "Casa e Arredo",
+  "subcategory": "Tessile camera da letto",
+  "department": "Casa e Arredo",
+  "price": 9.99,
+  "oldPrice": 14.899994,
+  "discountPct": 491,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://static-webstore.mdspa.it/img/p/1/2/1/2/5/12125-large_default.jpg"
+  ],
+  "features": [
+   "Guanciale saponetta, Materiale in memory, h 13 cm, Con federa in jersey,"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "145157",
+  "url": "https://webstore.mdspa.it/tessile-camera-da-letto/6146-guanciale-memory-h13-8057949100034.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "PROMO",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 9.99,
+  "maxPrice": 9.99
  },
  {
   "id": "md:6113",
@@ -41516,9 +41196,7 @@
    "https://static-webstore.mdspa.it/img/p/1/1/9/7/6/11976-large_default.jpg"
   ],
   "features": [
-   "Set ciotole,",
-   "Materiale in plastica,",
-   "4 pezzi,"
+   "Set ciotole, Materiale in plastica, 4 pezzi,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "143798",
@@ -42027,11 +41705,7 @@
    "https://static-webstore.mdspa.it/img/p/1/1/4/6/1/11461-large_default.jpg"
   ],
   "features": [
-   "Decorazione da parete,",
-   "Colore oro,",
-   "Materiale in ferro,",
-   "Viti per fissaggio non incluse,",
-   "Dimensioni 89.5X5.3X57,"
+   "Decorazione da parete, Colore oro, Materiale in ferro, Viti per fissaggio non incluse, Dimensioni 89.5X5.3X57,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "187438",
@@ -42853,39 +42527,6 @@
   "maxPrice": 2.39
  },
  {
-  "id": "md:5722",
-  "store": "md",
-  "title": "Pulitore a vapore multifunzioni",
-  "fullTitle": "ZEPHIR - PULITORE A VAPORE MULTIFUNZIONI",
-  "brand": "Zephir",
-  "category": "Casa e Arredo",
-  "subcategory": "Organizzazione e Pulizia Casa",
-  "department": "Casa e Arredo",
-  "price": 22.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/1/1/0/9/11109-large_default.jpg"
-  ],
-  "features": [
-   "Pulitore a vapore, Potenza 1000W, 9 accessori inclusi, Multifunzione: sgrassa, pulisce e sterilizza, Capacità 300ml, Pressione: 2.8, 3.2 BAR ,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "157581",
-  "url": "https://webstore.mdspa.it/organizzazione-e-pulizia-casa/5722-pulitore-a-vapore-multifunzion_-8019101709684.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 22.9,
-  "maxPrice": 22.9
- },
- {
   "id": "md:5687",
   "store": "md",
   "title": "TAVOLO PIEGHEVOLE 76.5x50CM",
@@ -43272,10 +42913,7 @@
    "https://static-webstore.mdspa.it/img/p/1/0/1/9/0/10190-large_default.jpg"
   ],
   "features": [
-   "Set 3 utensili,",
-   "Spatola multiuso con bordo seghettato,",
-   "Forchettone e pinza,",
-   "Manico in legno,"
+   "Set 3 utensili, Spatola multiuso con bordo seghettato, Forchettone e pinza, Manico in legno,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "186984",
@@ -43308,11 +42946,7 @@
    "https://static-webstore.mdspa.it/img/p/1/0/1/7/4/10174-large_default.jpg"
   ],
   "features": [
-   "Tovaglia,",
-   "80% cotone,",
-   "20% poliestere,",
-   "6 posti,",
-   "Fantasie assortite*,",
+   "Tovaglia, 80% cotone, 20% poliestere, 6 posti, Fantasie assortite*,",
    "*Specificare nelle note, al momento dell'acquisto, il colore e la fantasia desiderata! In caso di indisponibilità di magazzino, verrà spedita una fantasia casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -43720,9 +43354,7 @@
    "https://static-webstore.mdspa.it/img/p/9/6/2/3/9623-large_default.jpg"
   ],
   "features": [
-   "Padella alta black stone,",
-   "Diametro 28 cm,",
-   "Antiaderente,"
+   "Padella alta black stone, Diametro 28 cm, Antiaderente,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "159352",
@@ -44400,10 +44032,7 @@
    "https://static-webstore.mdspa.it/img/p/8/5/1/4/8514-large_default.jpg"
   ],
   "features": [
-   "Cantinetta in legno,",
-   "6 bottiglie,",
-   "Dimensioni 40x30x15 cm,",
-   "Colori disponibili bianco/legno naturale*,"
+   "Cantinetta in legno, 6 bottiglie, Dimensioni 40x30x15 cm, Colori disponibili bianco/legno naturale*,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "158617",
@@ -44436,9 +44065,7 @@
    "https://static-webstore.mdspa.it/img/p/8/4/8/9/8489-large_default.jpg"
   ],
   "features": [
-   "Tovaglia 12 posti,",
-   "100% cotone,",
-   "Fantasie varie*,",
+   "Tovaglia 12 posti, 100% cotone, Fantasie varie*,",
    "N.B: In caso di indisponibilità di magazzino, verrà spedita una fantasia casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -44472,10 +44099,7 @@
    "https://static-webstore.mdspa.it/img/p/8/4/3/4/8434-large_default.jpg"
   ],
   "features": [
-   "Teglia/forma per dolci,",
-   "In acciaio inox 18/10,",
-   "Antigraffio,",
-   "Dimensioni diametro 28 cm,"
+   "Teglia/forma per dolci, In acciaio inox 18/10, Antigraffio, Dimensioni diametro 28 cm,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "156218",
@@ -45194,9 +44818,9 @@
   "category": "Casa e Arredo",
   "subcategory": "Addobbi e decori di Natale",
   "department": "Casa e Arredo",
-  "price": 3.99,
+  "price": 3.49,
   "oldPrice": 4.989995,
-  "discountPct": 100,
+  "discountPct": 150,
   "basePrice": null,
   "packaging": null,
   "images": [
@@ -45215,7 +44839,7 @@
   "validUntil": null,
   "firstSeen": "2026-12-04",
   "timesSeen": 1,
-  "minPrice": 3.99,
+  "minPrice": 3.49,
   "maxPrice": 3.99
  },
  {
@@ -45251,42 +44875,6 @@
   "timesSeen": 1,
   "minPrice": 0.99,
   "maxPrice": 0.99
- },
- {
-  "id": "md:4011",
-  "store": "md",
-  "title": "Paraspifferi",
-  "fullTitle": "MD CASA - PARASPIFFERI",
-  "brand": "Md Casa",
-  "category": "Casa e Arredo",
-  "subcategory": "Addobbi e decori di Natale",
-  "department": "Casa e Arredo",
-  "price": 9.9,
-  "oldPrice": 12.899999,
-  "discountPct": 300,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/7/0/5/3/7053-large_default.jpg"
-  ],
-  "features": [
-   "Paraspifferi per la casa,",
-   "Misure 76x20h cm,",
-   "Colori vari*,",
-   "*Specificare nelle note, al momento dell'acquisto, il colore e la fantasia desiderata! In caso di indisponibilità di magazzino, verrà spedita una fantasia casuale."
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "186282",
-  "url": "https://webstore.mdspa.it/addobbi-e-decori-di-natale/4011-PARASPIFFERI-8052239062825.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 9.9,
-  "maxPrice": 9.9
  },
  {
   "id": "md:3800",
@@ -46012,10 +45600,7 @@
    "https://static-webstore.mdspa.it/img/p/7/4/9/9/7499-large_default.jpg"
   ],
   "features": [
-   "Tovaglia 12 posti,",
-   "In cotone,",
-   "Dimensioni 140 x 240 cm,",
-   "Fantasie vari*,",
+   "Tovaglia 12 posti, In cotone, Dimensioni 140 x 240 cm, Fantasie vari*,",
    "*Specificare nelle note, al momento dell'acquisto, il colore e la fantasia desiderata! In caso di indisponibilità di magazzino, verrà spedita una fantasia casuale.",
    "Normal",
    "0",
@@ -47183,6 +46768,39 @@
   "maxPrice": 39.9
  },
  {
+  "id": "md:7575",
+  "store": "md",
+  "title": "Hyper kio urban e-mobility per bambini",
+  "fullTitle": "DUCATI - HYPER KIO URBAN E-MOBILITY PER BAMBINI",
+  "brand": "Ducati",
+  "category": "Sport e Tempo libero",
+  "subcategory": "Acquascooter, Go-kart e tricicli elettrici",
+  "department": "Sport e Tempo libero",
+  "price": 99,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/15976-large_default/hyper-kio-urban-e-mobility.jpg"
+  ],
+  "features": [
+   "Moto Elettrica Ducati per Bambini, Stile Racing, Luci LED"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "500294",
+  "url": "https://webstore.mdspa.it/mobilita-elettrica/7575-hyper-kio-urban-e-mobility-8055404798994.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 99,
+  "maxPrice": 99
+ },
+ {
   "id": "md:7573",
   "store": "md",
   "title": "Acquascooter reef one urban e-mobility 300w",
@@ -47247,39 +46865,6 @@
   "timesSeen": 1,
   "minPrice": 9.99,
   "maxPrice": 9.99
- },
- {
-  "id": "md:7551",
-  "store": "md",
-  "title": "Borraccia termica per bambini fantasie varie",
-  "fullTitle": "MD CASA - BORRACCIA TERMICA PER BAMBINI FANTASIE VARIE",
-  "brand": "Md Casa",
-  "category": "Sport e Tempo libero",
-  "subcategory": "Fitness ",
-  "department": "Sport e Tempo libero",
-  "price": 4.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/15915-large_default/borraccia-termica-doppia-camer.jpg"
-  ],
-  "features": [
-   "Borraccia Termica per Bambini 400 ml, Pratica, Sicura e Ideale per Ogni Giorno"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "102597",
-  "url": "https://webstore.mdspa.it/fitness-/7551-1058-borraccia-termica-doppia-camer-8052239025974.html#/231-modello-unicorno",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 4.99,
-  "maxPrice": 4.99
  },
  {
   "id": "md:7514",
@@ -47612,72 +47197,6 @@
   "maxPrice": 5.99
  },
  {
-  "id": "md:7357",
-  "store": "md",
-  "title": "Coprisedile auto per animali",
-  "fullTitle": "MIBA - COPRISEDILE AUTO PER ANIMALI",
-  "brand": "MIBA",
-  "category": "Sport e Tempo libero",
-  "subcategory": "Accessori per animali",
-  "department": "Sport e Tempo libero",
-  "price": 19.9,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/15248-large_default/coprisedile-auto-x-animali.jpg"
-  ],
-  "features": [
-   "Coprisedile per animali, dimensioni 137x147cm"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "102238",
-  "url": "https://webstore.mdspa.it/accessori-per-animali/7357-coprisedile-auto-x-animali-8052239022386.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 19.9,
-  "maxPrice": 19.9
- },
- {
-  "id": "md:7356",
-  "store": "md",
-  "title": "TIRAGRAFFI 30x30x51CM",
-  "fullTitle": "MIBA - TIRAGRAFFI 30x30x51CM",
-  "brand": "MIBA",
-  "category": "Sport e Tempo libero",
-  "subcategory": "Accessori per animali",
-  "department": "Sport e Tempo libero",
-  "price": 9.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://webstore.mdspa.it/15247-large_default/tiragraffi-303051.jpg"
-  ],
-  "features": [
-   "Tiragraffi, dimensioni 30x30x53cm, colore marrone"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "102229",
-  "url": "https://webstore.mdspa.it/accessori-per-animali/7356-tiragraffi-303051-8052239022294.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 9.99,
-  "maxPrice": 9.99
- },
- {
   "id": "md:7355",
   "store": "md",
   "title": "TIRAGRAFFI GRANDE 49x49x138CM",
@@ -47765,7 +47284,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "102066",
-  "url": "https://webstore.mdspa.it/scuola-e-ufficio/7340-945-borsa-pranzo-9l-26-5x15x22-5-8052239020665.html#/161-colore-rossa",
+  "url": "https://webstore.mdspa.it/scuola-e-ufficio/7340-947-borsa-pranzo-9l-26-5x15x22-5-8052239020665.html#/8-colore-grigio",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -48458,7 +47977,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188494",
-  "url": "https://webstore.mdspa.it/scuola-e-ufficio/6961-646-borraccia-richiudibile-8052239084940.html#/220-modello-cf2404cy20_c",
+  "url": "https://webstore.mdspa.it/scuola-e-ufficio/6961-647-borraccia-richiudibile-8052239084940.html#/221-modello-cf2404cy20_d",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -48692,7 +48211,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "189237",
-  "url": "https://webstore.mdspa.it/mare-e-campeggio/6903-606-travel-cuscino-maschera-bottig-8052239092372.html#/111-colore-blu_navy",
+  "url": "https://webstore.mdspa.it/mare-e-campeggio/6903-607-travel-cuscino-maschera-bottig-8052239092372.html#/1-colore-rosso",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "CATALOG",
   "onlineAvailable": true,
@@ -49620,9 +49139,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/6/6/5/13665-large_default.jpg"
   ],
   "features": [
-   "Set borsette da viaggio,",
-   "3 pezzi,",
-   "Colori vari*,",
+   "Set borsette da viaggio, 3 pezzi, Colori vari*,",
    "*Specificare nelle note, al momento dell'acquisto, il colore e la fantasia desiderata! In caso di indisponibilità di magazzino, verrà spedita una fantasia casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -49656,8 +49173,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/4/1/9/13419-large_default.jpg"
   ],
   "features": [
-   "Tris gioco da tavolo,",
-   "Materiale in mdf,"
+   "Tris gioco da tavolo, Materiale in mdf,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188730",
@@ -49671,39 +49187,6 @@
   "timesSeen": 1,
   "minPrice": 9.99,
   "maxPrice": 9.99
- },
- {
-  "id": "md:6692",
-  "store": "md",
-  "title": "Formine in argilla da dipingere",
-  "fullTitle": "FORMINE IN ARGILLA DA DIPINGERE",
-  "brand": "Piccolino Baby",
-  "category": "Sport e Tempo libero",
-  "subcategory": "Giocattoli",
-  "department": "Sport e Tempo libero",
-  "price": 2.99,
-  "oldPrice": 3.989998,
-  "discountPct": 100,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/3/5/7/3/13573-large_default.jpg"
-  ],
-  "features": [
-   "Formine, Materiale argilla, da dipingere, Fantasie varie,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "188829",
-  "url": "https://webstore.mdspa.it/giocattoli/6692-431-formine-in-argilla-da-dipinger-8052239088290.html#/147-modello-auto",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 2.99,
-  "maxPrice": 2.99
  },
  {
   "id": "md:6635",
@@ -49747,9 +49230,9 @@
   "category": "Sport e Tempo libero",
   "subcategory": "Mare e Campeggio",
   "department": "Sport e Tempo libero",
-  "price": 16.9,
-  "oldPrice": 24.900005,
-  "discountPct": 800,
+  "price": 24.9,
+  "oldPrice": null,
+  "discountPct": null,
   "basePrice": null,
   "packaging": null,
   "images": [
@@ -49760,16 +49243,16 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188750",
-  "url": "https://webstore.mdspa.it/mare-e-campeggio/6634-371-bagaglio-a-mano-in-pp-s-8052239087507.html#/18-colore-beige",
+  "url": "https://webstore.mdspa.it/mare-e-campeggio/6634-369-bagaglio-a-mano-in-pp-s-8052239087507.html#/10-modello-rosa",
   "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
+  "availabilityType": "CATALOG",
   "onlineAvailable": true,
   "validFrom": null,
   "validUntil": null,
   "firstSeen": "2026-12-04",
   "timesSeen": 1,
   "minPrice": 16.9,
-  "maxPrice": 16.9
+  "maxPrice": 24.9
  },
  {
   "id": "md:6583",
@@ -49856,8 +49339,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/0/7/3/13073-large_default.jpg"
   ],
   "features": [
-   "Tagliaunghie per animali,",
-   "Con pinzetta,"
+   "Tagliaunghie per animali, Con pinzetta,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "186447",
@@ -49890,9 +49372,7 @@
    "https://static-webstore.mdspa.it/img/p/1/3/0/6/1/13061-large_default.jpg"
   ],
   "features": [
-   "Tappeto raccogli sabbia,",
-   "Dimensioni 60x36 cm,",
-   "Colori: grigio - rosa - nero*,",
+   "Tappeto raccogli sabbia, Dimensioni 60x36 cm, Colori: grigio - rosa - nero*,",
    "*Specificare nelle note al momento dell'acquisto il colore desiderato. In caso di indisponibilità di magazzino verrà spedito un colore casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -50138,7 +49618,7 @@
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "188457",
-  "url": "https://webstore.mdspa.it/fitness-/6468-264-scarpe-da-ginnastica-unisex-8052239084575.html#/81-taglia-36",
+  "url": "https://webstore.mdspa.it/fitness-/6468-270-scarpe-da-ginnastica-unisex-8052239084575.html#/87-taglia-42",
   "availabilityText": "Disponibile su MD Webstore",
   "availabilityType": "PROMO",
   "onlineAvailable": true,
@@ -50260,39 +49740,6 @@
   "maxPrice": 12.9
  },
  {
-  "id": "md:6300",
-  "store": "md",
-  "title": "Gioco bingo",
-  "fullTitle": "GIOCO BINGO",
-  "brand": "Giaquinto",
-  "category": "Sport e Tempo libero",
-  "subcategory": "Giocattoli",
-  "department": "Sport e Tempo libero",
-  "price": 5.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/1/2/4/9/7/12497-large_default.jpg"
-  ],
-  "features": [
-   "Gioco Bingo, Età 3+,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "145184",
-  "url": "https://webstore.mdspa.it/giocattoli/6300-gioco-bingo-8058486096118.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 5.99,
-  "maxPrice": 5.99
- },
- {
   "id": "md:6298",
   "store": "md",
   "title": "Dino&baby dino girotondo nascondino",
@@ -50381,9 +49828,7 @@
    "https://static-webstore.mdspa.it/img/p/1/2/4/7/6/12476-large_default.jpg"
   ],
   "features": [
-   "Nerf dinosquad,",
-   "Con 5 ricariche,",
-   "Età consigliata 8+,"
+   "Nerf dinosquad, Con 5 ricariche, Età consigliata 8+,"
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
   "ian": "145353",
@@ -50805,6 +50250,39 @@
   "timesSeen": 1,
   "minPrice": 9.9,
   "maxPrice": 9.9
+ },
+ {
+  "id": "md:5938",
+  "store": "md",
+  "title": "Mtb berlino alluminio 29''",
+  "fullTitle": "DENVER BIKE - MTB BERLINO ALLUMINIO 29''",
+  "brand": "Denver Bike",
+  "category": "Sport e Tempo libero",
+  "subcategory": "Biciclette da adulto",
+  "department": "Sport e Tempo libero",
+  "price": 279,
+  "oldPrice": null,
+  "discountPct": null,
+  "basePrice": null,
+  "packaging": null,
+  "images": [
+   "https://webstore.mdspa.it/15672-large_default/mtb-29-berlino-alluminio.jpg"
+  ],
+  "features": [
+   "Mountain Bike 29” Berlino in Alluminio con Freni a Disco e Cambio Shimano 21 Velocità"
+  ],
+  "note": "MD Webstore · spedizione o ritiro in negozio",
+  "ian": "500054",
+  "url": "https://webstore.mdspa.it/bicicletta-adulto-e-e-bike/5938-mtb-29-berlino-alluminio-8015244580104.html",
+  "availabilityText": "Disponibile su MD Webstore",
+  "availabilityType": "CATALOG",
+  "onlineAvailable": true,
+  "validFrom": null,
+  "validUntil": null,
+  "firstSeen": "2026-12-21",
+  "timesSeen": 1,
+  "minPrice": 279,
+  "maxPrice": 279
  },
  {
   "id": "md:5924",
@@ -52519,39 +51997,6 @@
   "maxPrice": 99
  },
  {
-  "id": "md:5021",
-  "store": "md",
-  "title": "Bicicletta rt boy skate 14''",
-  "fullTitle": "DENVER BIKE - BICICLETTA RT BOY SKATE 14''",
-  "brand": "Denver Bike",
-  "category": "Sport e Tempo libero",
-  "subcategory": "Bicicletta bambino",
-  "department": "Sport e Tempo libero",
-  "price": 99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/9/4/4/4/9444-large_default.jpg"
-  ],
-  "features": [
-   "Telaio 14 Acciaio MTB Slooping Nylon, Forcella 14 Acciaio MTB Nylon, Ruote Acciaio Verniciate , Coperture MTB, Camere V-SCHRADER, Guarnitura ACCIAO Z.26 P.85 mm, Pedali MTB PLASTICA, Serie movimento NYLON, Serie sterzo NYLON, Ruota Libera Z.16, Manubrio ACCIAO MTB, Manopole PVC D.22mm, Sella MORBIDA, Leve freno PLASTICA DX-SX, Freni ACCIAO CALIPER ANTERIORE+POSTERIORE, Campanello ACCIAIO CROMATO, Parafanghi e Carter PLASTICA MTB , Stabilizzatori 14/16 ACCIAIO RUOTA PLASTICA, Soffietto e Copri N.1 PLASTICA, Copri collarino N.1 PLASTICA, Accessori MASCHERINA E BORRACCIA, Peso Kg 8,7, Decalcomanie SKATE RT BOY, Colore BIANCO E BLU 5002, Bollino ISO 8098"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "159321",
-  "url": "https://webstore.mdspa.it/bicicletta-bambino/5021-bici-rt-boy-skate-14--8015244244006.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 99,
-  "maxPrice": 99
- },
- {
   "id": "md:5020",
   "store": "md",
   "title": "Denverbike - bicicletta urban skate 14''",
@@ -52583,39 +52028,6 @@
   "timesSeen": 1,
   "minPrice": 99,
   "maxPrice": 99
- },
- {
-  "id": "md:5019",
-  "store": "md",
-  "title": "Bicicletta teen monster 14''",
-  "fullTitle": "DENVER BIKE - BICICLETTA TEEN MONSTER 14''",
-  "brand": "Denver Bike",
-  "category": "Sport e Tempo libero",
-  "subcategory": "Bicicletta bambino",
-  "department": "Sport e Tempo libero",
-  "price": 89,
-  "oldPrice": 98.999999,
-  "discountPct": 1,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/9/4/4/2/9442-large_default.jpg"
-  ],
-  "features": [
-   "Telaio 14 Acciaio MTB Slooping Nylon, Forcella 14 Acciaio MTB Nylon, Ruote Acciaio Verniciate , Coperture MTB, Camere V-SCHRADER, Guarnitura ACCIAO Z.26 P.85 mm, Pedali MTB PLASTICA, Serie movimento NYLON, Serie sterzo NYLON, Ruota Libera Z.16, Manubrio ACCIAO MTB, Manopole PVC D.22mm, Sella MORBIDA, Leve freno PLASTICA DX-SX, Freni ACCIAO CALIPER ANTERIORE+POSTERIORE, Campanello ACCIAIO, Parafanghi e Carter PLASTICA MTB , Stabilizzatori 14/16 ACCIAIO RUOTA PLASTICA, Soffietto e Copri N.1 PLASTICA, Copri collarino N.2 PLASTICA, Accessori MASCHERINA E BORRACCIA, Peso Kg 8,7, Decalcomanie TEEN MONSTER, Colore BIANCO, Bollino ISO 8098,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "159324",
-  "url": "https://webstore.mdspa.it/bicicletta-bambino/5019-bici-teen-monster-14--8015244244051.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 89,
-  "maxPrice": 89
  },
  {
   "id": "md:5018",
@@ -52985,10 +52397,7 @@
    "https://static-webstore.mdspa.it/img/p/8/4/7/2/8472-large_default.jpg"
   ],
   "features": [
-   "Silver wheel auto,",
-   "In scala 1:24,",
-   "Scocca in ABS,",
-   "Modelli e colori vari*,",
+   "Silver wheel auto, In scala 1:24, Scocca in ABS, Modelli e colori vari*,",
    "*Specificare nelle note, al momento dell'acquisto, il colore e la fantasia desiderata! In caso di indisponibilità di magazzino, verrà spedita una fantasia casuale."
   ],
   "note": "MD Webstore · spedizione o ritiro in negozio",
@@ -53324,39 +52733,6 @@
   "maxPrice": 1.99
  },
  {
-  "id": "md:3516",
-  "store": "md",
-  "title": "Sottociotola per animali",
-  "fullTitle": "SOTTOCIOTOLA PER ANIMALI",
-  "brand": "MIBA",
-  "category": "Sport e Tempo libero",
-  "subcategory": "Accessori per animali",
-  "department": "Sport e Tempo libero",
-  "price": 4.99,
-  "oldPrice": null,
-  "discountPct": null,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/5/8/2/6/5826-large_default.jpg"
-  ],
-  "features": [
-   "Sottociotola per cani e gatti, Con fondo Antiscivolo, Dimensioni 48 x 30 cm,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "185977",
-  "url": "https://webstore.mdspa.it/accessori-per-animali/3516-sottociotola-cani-e-gatti-8052239009776.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "CATALOG",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 4.99,
-  "maxPrice": 4.99
- },
- {
   "id": "md:3514",
   "store": "md",
   "title": "Guinzaglio estendibile taglia s",
@@ -53421,39 +52797,6 @@
   "timesSeen": 1,
   "minPrice": 27.3,
   "maxPrice": 27.3
- },
- {
-  "id": "md:3390",
-  "store": "md",
-  "title": "Radiocom nightrider",
-  "fullTitle": "RADIOCOM NIGHTRIDER",
-  "brand": null,
-  "category": "Sport e Tempo libero",
-  "subcategory": "Giocattoli",
-  "department": "Sport e Tempo libero",
-  "price": 13.93,
-  "oldPrice": 19.900006,
-  "discountPct": 597,
-  "basePrice": null,
-  "packaging": null,
-  "images": [
-   "https://static-webstore.mdspa.it/img/p/5/6/2/0/5620-large_default.jpg"
-  ],
-  "features": [
-   "Radiocom Nightrider, Scala 1:16, Per bambini dai 6 anni in su,"
-  ],
-  "note": "MD Webstore · spedizione o ritiro in negozio",
-  "ian": "157093",
-  "url": "https://webstore.mdspa.it/giocattoli/3390-radiocom-nightrider-sc-1-16-8017293406824.html",
-  "availabilityText": "Disponibile su MD Webstore",
-  "availabilityType": "PROMO",
-  "onlineAvailable": true,
-  "validFrom": null,
-  "validUntil": null,
-  "firstSeen": "2026-12-04",
-  "timesSeen": 1,
-  "minPrice": 13.93,
-  "maxPrice": 13.93
  },
  {
   "id": "md:3221",
