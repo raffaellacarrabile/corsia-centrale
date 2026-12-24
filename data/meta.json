@@ -1,11 +1,12 @@
 {
- "updatedAt": "2026-12-23T14:12:23.545Z",
+ "updatedAt": "2026-12-24T14:13:58.619Z",
  "counts": {
-  "lidl": 65,
+  "lidl": 106,
   "eurospin": 773,
   "md": 738
  },
  "errors": {
-  "eurospin": "Eurospin ha risposto 403 per categoria 41496 pag 1"
+  "eurospin": "Eurospin ha risposto 403 per categoria 41496 pag 1",
+  "md": "MD Webstore ha risposto 403 per 1412-fai-da-te-auto-e-moto pag 1"
  }
 }
