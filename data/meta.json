@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-26T13:36:23.479Z",
+ "updatedAt": "2026-12-28T17:06:11.015Z",
  "counts": {
-  "lidl": 106,
+  "lidl": 40,
   "eurospin": 773,
-  "md": 738
+  "md": 740
  },
  "errors": {
   "eurospin": "Eurospin ha risposto 403 per categoria 41496 pag 1"
